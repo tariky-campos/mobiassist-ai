@@ -1,0 +1,22 @@
+[
+    {
+        "pergunta": "Quanto custa a plataforma?",
+        "resposta": "O valor depende das necessidades do evento. Solicite uma proposta comercial."
+    },
+    {
+        "pergunta": "A plataforma permite realizar inscricoes?",
+        "resposta": "Sim, permite gerenciar inscricoes de participantes."
+    },
+    {
+        "pergunta": "E possivel emitir certificados?",
+        "resposta": "Sim, a plataforma demonstrativa possui emissao de certificados."
+    },
+    {
+        "pergunta": "Como solicitar um orcamento?",
+        "resposta": "Informe o nome, a data, a quantidade de participantes e as funcionalidades desejadas."
+    },
+    {
+        "pergunta": "A plataforma possui credenciamento?",
+        "resposta": "Sim, permite realizar o credenciamento dos participantes."
+    }
+]

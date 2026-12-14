@@ -1,0 +1,33 @@
+{
+    "nome": "MobiAssist",
+    "descricao": "Plataforma demonstrativa de gerenciamento de eventos.",
+    "publico_alvo": [
+        "Organizadores de eventos",
+        "Empresas",
+        "Instituicoes de ensino"
+    ],
+    "funcionalidades": [
+        "Gerenciamento de inscricoes",
+        "Credenciamento de participantes",
+        "Emissao de certificados",
+        "Comunicacao com participantes",
+        "Gerenciamento de modalidades de inscricao"
+    ],
+    "tipos_eventos": [
+        "Congressos",
+        "Palestras",
+        "Workshops",
+        "Eventos academicos",
+        "Eventos corporativos"
+    ],
+    "informacoes_comerciais": {
+        "precos": "Sob consulta",
+        "orcamento": "Deve ser solicitado a equipe comercial",
+        "informacoes_necessarias": [
+            "Nome do evento",
+            "Data do evento",
+            "Quantidade estimada de participantes",
+            "Funcionalidades desejadas"
+        ]
+    }
+}
